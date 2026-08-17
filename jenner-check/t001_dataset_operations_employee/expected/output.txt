@@ -1,0 +1,58 @@
+
+EmpID  EmpFName  EmpLName  EmpGen  Salary
+-----  --------  --------  ------  ------
+    1  Markk     Twain     Male     95000
+    2  Jack      Frost     Male     79500
+    3  Linda     Brooks    Female   88800
+    .  Jones     Female    72000        .
+    .  Sinfried  Male      82000        .
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.Employee
+Observations:  5
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  EmpFName  Char      8          
+  2  EmpGen    Char      8          
+  3  EmpID      Num      8          
+  4  EmpLName  Char      8          
+  5  Salary     Num      8          
+
+-------------------------------------------------------------------------------
+
+
+CompID  CompName     Country  CMMLevel  NumberofHeadquarter
+------  --------  ----------  --------  -------------------
+     1  Netflix   Washington  6                           2
+     2  Amazon    Seattle     8                           6
+     3  Google    California  7                           8
+     5  IBM       NewYork     5                           2
+     6  Sigma6    Texas       4                           1
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.Company
+Observations:  5
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable             Type    Len  Format  Label
+---  -------------------  ----  -----  ------  -----
+  1  CMMLevel             Char      8          
+  2  CompID                Num      8          
+  3  CompName             Char      8          
+  4  Country              Char     10          
+  5  NumberofHeadquarter   Num      8          
+
+-------------------------------------------------------------------------------
+

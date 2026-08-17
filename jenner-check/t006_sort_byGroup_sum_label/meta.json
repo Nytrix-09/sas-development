@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sort_byGroup_sum_label",
+  "source_file": "labelling_and_formatting.sas",
+  "source_blob_sha": "29594f7bef6a4ed80a5674fadea092f069f0afa1",
+  "source_commit": "35c8d0e3fc79f16a277a3d573bbbeb621f2da625",
+  "notes": "Byte-identical copy of labelling_and_formatting.sas in full: builds the payroll dataset, sorts by country/descending salary, prints BY-group salary subtotals with TITLE/FOOTNOTE, then a labeled PROC PRINT (employeeID -> 'Employee ID', lastname -> 'Last Name'). No edits needed; fully self-contained."
+}

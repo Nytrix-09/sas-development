@@ -1,0 +1,53 @@
+
+  Obs  employeeID       Lname    Fname  country
+-----  ----------  ----------  -------  -------
+    1  1           Wharton     Ruby     UK
+    2  2           Brown       Toby     USA
+    3  3           Becker      Decker   RU
+    4  4           Andrew      Joseph   IND
+    5  5           Scott       Michael  UK
+    6  6           Jenner      Stormie  RU
+    7  7           Mayweather  Floyd    IND
+    8  8           Sabastian   Vettel   RU
+    9  9           Mills       Richard  UK
+   10  10          Preston     Rowley   USA
+
+  Obs  employeeID       Lname    Fname        country
+-----  ----------  ----------  -------  -------------
+    1  1           Wharton     Ruby     England
+    2  2           Brown       Toby     United States
+    3  3           Becker      Decker   Russia
+    4  4           Andrew      Joseph   India
+    5  5           Scott       Michael  England
+    6  6           Jenner      Stormie  Russia
+    7  7           Mayweather  Floyd    India
+    8  8           Sabastian   Vettel   Russia
+    9  9           Mills       Richard  England
+   10  10          Preston     Rowley   United States
+
+  Obs  employeeID    Fname       Lname  Gender      jobTitle  country  Qualification  birthDate  Salary  hireDate
+-----  ----------  -------  ----------  ------  ------------  -------  -------------  ---------  ------  --------
+    1  1           Ruby     Wharton     F       Manager       UK       Undergrad          14153   Tier1     22071
+    2  2           Toby     Brown       M       SalesRepI     USA      Postgrad           13289   Tier2     22045
+    3  3           Decker   Becker      M       SalesManager  RU       Diploma            14035   Tier1     21952
+    4  4           Joseph   Andrew      M       SalesRepII    IND      Diploma            12982   Tier3     21990
+    5  5           Michael  Scott       M       Manager       UK       Postgrad           14610   Tier3     22258
+    6  6           Stormie  Jenner      F       SalesRepII    RU       Postgrad           13944   Tier1     22190
+    7  7           Floyd    Mayweather  M       SalesRepI     IND      Undergrad          13307   Tier1     22096
+    8  8           Vettel   Sabastian   M       SalesRepII    RU       Undergrad          14579   Tier1     22106
+    9  9           Richard  Mills       M       SalesRepI     UK       Diploma            14668   Tier1     22013
+   10  10          Rowley   Preston     F       Manager       USA      Postgrad           14125   Tier2     22074
+
+  Obs  employeeID  Fname       Lname  Gender      jobTitle  country  Qualification  birthDate   Salary  hireDate
+-----  ----------  -----  ----------  ------  ------------  -------  -------------  ---------  -------  --------
+    1  1           Ru     Wharton     F       Manager       UK       Undergrad          14153  Class A     22071
+    2  2           To     Brown       M       SalesRepI     USA      Postgrad           13289  Class B     22045
+    3  3           De     Becker      M       SalesManager  RU       Diploma            14035  Class A     21952
+    4  4           Jo     Andrew      M       SalesRepII    IND      Diploma            12982  Class C     21990
+    5  5           Mi     Scott       M       Manager       UK       Postgrad           14610  Class C     22258
+    6  6           St     Jenner      F       SalesRepII    RU       Postgrad           13944  Class A     22190
+    7  7           Fl     Mayweather  M       SalesRepI     IND      Undergrad          13307  Class B     22096
+    8  8           Ve     Sabastian   M       SalesRepII    RU       Undergrad          14579  Class A     22106
+    9  9           Ri     Mills       M       SalesRepI     UK       Diploma            14668  Class B     22013
+   10  10          Ro     Preston     F       Manager       USA      Postgrad           14125  Class B     22074
+

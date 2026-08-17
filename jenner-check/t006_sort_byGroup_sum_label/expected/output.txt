@@ -1,0 +1,59 @@
+                                           Employee Salary Report by Country
+
+
+    Obs  employeeID  firstName    lastName  Gender      jobTitle  country  Qualification  birthDate  Salary   hireDate
+-------  ----------  ---------  ----------  ------  ------------  -------  -------------  ---------  ------  ---------
+country=America
+
+    Obs  employeeID  firstName    lastName  Gender      jobTitle  country  Qualification  birthDate  Salary   hireDate  
+      1  10          Rowley     Preston     F       Manager       America  Postgrad       03SEP1998   70000  08JUN2020
+      2  2           Toby       Brown       M       SalesRepI     America  Postgrad       20MAY1996   60000  10MAY2020
+                                                                                                     ======             
+country                                                           America                            130000             
+
+country=England
+
+    Obs  employeeID  firstName    lastName  Gender      jobTitle  country  Qualification  birthDate  Salary   hireDate  
+      1  5           Michael    Scott       M       Manager       England  Postgrad       01JAN2000  120000  09DEC2020
+      2  9           Richard    Mills       M       SalesRepI     England  Diploma        28FEB2000   50000  08APR2020
+      3  1           Ruby       Wharton     F       Manager       England  Undergrad      01OCT1998   40000  05JUN2020
+                                                                                                     ======             
+country                                                           England                            210000             
+
+country=India
+
+    Obs  employeeID  firstName    lastName  Gender      jobTitle  country  Qualification  birthDate  Salary   hireDate  
+      1  4           Joseph     Andrew      M       SalesRepII    India    Diploma        18JUL1995   90000  16MAR2020
+      2  7           Floyd      Mayweather  M       SalesRepI     India    Undergrad      07JUN1996   50000  30JUN2020
+                                                                                                     ======             
+country                                                             India                            140000             
+
+country=Russia
+
+    Obs  employeeID  firstName    lastName  Gender      jobTitle  country  Qualification  birthDate  Salary   hireDate  
+      1  6           Stormie    Jenner      F       SalesRepII    Russia   Postgrad       06MAR1998   40000  02OCT2020
+      2  3           Decker     Becker      M       SalesManager  Russia   Diploma        05JUN1998   30000  07FEB2020
+      3  8           Vettel     Sabastian   M       SalesRepII    Russia   Undergrad      01DEC1999   20000  10JUL2020
+                                                                                                     ======             
+country                                                            Russia                             90000             
+                                                                                                     ======             
+                                                                                                     570000             
+
+
+Confidential
+                                                    Employee Details
+
+  Obs  Employee ID   Last Name  Salary
+    1  1            Wharton      40000
+    2  2            Brown        60000
+    3  3            Becker       30000
+    4  4            Andrew       90000
+    5  5            Scott       120000
+    6  6            Jenner       40000
+    7  7            Mayweather   50000
+    8  8            Sabastian    20000
+    9  9            Mills        50000
+   10  10           Preston      70000
+
+
+Confidential

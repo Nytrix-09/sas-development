@@ -1,0 +1,56 @@
+
+EmployeeId  FName    LName  Gender        JobTitle  Country  Birthdate  Salary   Hiredate
+----------  -----  -------  ------  --------------  -------  ---------  ------  ---------
+         6  Jim    Halpert  M       Representative  UK       09JUL2000   54500  11DEC2020
+
+EmployeeId     FName    LName  Gender        JobTitle  Country  Birthdate  Salary   Hiredate
+----------  --------  -------  ------  --------------  -------  ---------  ------  ---------
+         2  Ruby      Wharton  F       QA              UK       07JUN1992   88000  09SEP2018
+         3  Jayshree  Ramesh   F       HR              India    09JAN1989   94500  20JUL2011
+         4  Morgan    Stanley  M       Accountant      USA      31DEC1995   69000  07JUL2015
+         5  Ed        Helms    M       Broker          UK       04JUN1994   78450  22OCT2018
+         6  Jim       Halpert  M       Representative  UK       09JUL2000   54500  11DEC2020
+         9  Andrew    Bernard  M       Salesman        USA      21SEP1986   69500  25FEB2011
+        10  Meredith  Palmer   F       Accountant      India    09MAY1979   56800  25JAN2009
+
+                                           Employee Salary Report By Country
+
+
+EmployeeId     FName    LName  Gender        JobTitle  Country  Birthdate  Salary   Hiredate
+----------  --------  -------  ------  --------------  -------  ---------  ------  ---------
+country=India
+
+EmployeeId     FName    LName  Gender        JobTitle  Country  Birthdate  Salary   Hiredate  
+         3  Jayshree  Ramesh   F       HR              India    09JAN1989   94500  20JUL2011
+        10  Meredith  Palmer   F       Accountant      India    09MAY1979   56800  25JAN2009
+==========                                                                 ======             
+country                                                  India             151300             
+
+country=Ireland
+
+EmployeeId     FName    LName  Gender        JobTitle  Country  Birthdate  Salary   Hiredate  
+         7  Dwight    Schrute  M       Salesman        Ireland  15JUN1988  128000  05NOV2010
+
+country=UK
+
+EmployeeId     FName    LName  Gender        JobTitle  Country  Birthdate  Salary   Hiredate  
+         2  Ruby      Wharton  F       QA              UK       07JUN1992   88000  09SEP2018
+         5  Ed        Helms    M       Broker          UK       04JUN1994   78450  22OCT2018
+         6  Jim       Halpert  M       Representative  UK       09JUL2000   54500  11DEC2020
+==========                                                                 ======             
+country                                                     UK             220950             
+
+country=USA
+
+EmployeeId     FName    LName  Gender        JobTitle  Country  Birthdate  Salary   Hiredate  
+         8  Michael   Scott    M       Manager         USA      01APR1970  150000  27AUG2007
+         1  Alan      Tims     M       Developer       USA      12AUG1985  126000  04JUL2017
+         9  Andrew    Bernard  M       Salesman        USA      21SEP1986   69500  25FEB2011
+         4  Morgan    Stanley  M       Accountant      USA      31DEC1995   69000  07JUL2015
+==========                                                                 ======             
+country                                                    USA             414500             
+                                                                           ======             
+                                                                           914750             
+
+
+Confidential
