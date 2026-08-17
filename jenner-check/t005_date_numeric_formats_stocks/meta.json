@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_date_numeric_formats_stocks",
+  "source_file": "formatting_1.sas",
+  "source_blob_sha": "99898becb9f4b52e9008a6ac195160c9c942b969",
+  "source_commit": "35c8d0e3fc79f16a277a3d573bbbeb621f2da625",
+  "notes": "Extract of formatting_1.sas: sorts sashelp.stocks descending by volume, then applies DOLLARw.d and COMMAw.d numeric formats and four different date formats (MMDDYY8, DDMMYY10, DATE9, MONYY7, YEAR4). Trimmed the duplicate COMMA/COMMAX/MMDDYY6 repeats from the original for a focused bundle; the exercised PROC options/format names are unchanged from the source."
+}

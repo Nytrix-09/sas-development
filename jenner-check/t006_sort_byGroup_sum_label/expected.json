@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T07:09:00Z",
+  "_captured_run_id": "r_84637c2a90b24ca59b73d8bc7ac861f0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote payroll (10 rows, 10 columns).",
+    "NOTE: Wrote work.sortpayroll (10 rows, 10 columns).",
+    "NOTE: Option TITLE changed to Employee Salary Report by Country."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_where_and_byGroup_sales",
+  "source_file": "nb2.sas",
+  "source_blob_sha": "67e2d17c71b24aa6b927ff69e8a60aee1018115b",
+  "source_commit": "35c8d0e3fc79f16a277a3d573bbbeb621f2da625",
+  "notes": "Extract of nb2.sas: builds the sales dataset (DDMMYY10 date informats) from inline datalines, applies WHERE jobtitle LIKE '%Rep%' and a compound salary>5000 & salary<100000 WHERE, then sorts and prints country BY-group salary subtotals with TITLE/FOOTNOTE. Dropped the redundant IN-operator and plain unsorted PROC PRINT blocks already covered by other bundles; no other edits."
+}

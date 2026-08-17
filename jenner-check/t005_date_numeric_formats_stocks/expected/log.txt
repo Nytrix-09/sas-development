@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC SORT data=sashelp.stocks
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 699 rows from sashelp.stocks.
+NOTE: Wrote sortstock (100 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT data=work.sortstock
+
+NOTE: PROC PRINT completed: 100 observations printed, 6 variables
+NOTE: PROC PRINT data=work.sortstock
+
+NOTE: PROC PRINT completed: 100 observations printed, 2 variables
+NOTE: PROC PRINT data=work.sortstock
+
+NOTE: PROC PRINT completed: 100 observations printed, 2 variables
+NOTE: PROC PRINT data=work.sortstock
+
+NOTE: PROC PRINT completed: 100 observations printed, 2 variables
+NOTE: PROC PRINT data=work.sortstock
+
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables
+NOTE: PROC PRINT data=sashelp.stocks
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables
+NOTE: PROC PRINT data=sashelp.stocks
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables
+NOTE: PROC PRINT data=sashelp.stocks
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables
+NOTE: PROC PRINT data=sashelp.stocks
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: PROC PRINT completed: 100 observations printed, 8 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_dataset_operations_employee",
+  "source_file": "dataset_operations.sas",
+  "source_blob_sha": "8e115d24dddc0b4965ea6c28d2c153a7371eca93",
+  "source_commit": "35c8d0e3fc79f16a277a3d573bbbeb621f2da625",
+  "notes": "Byte-identical extract of the opening section of dataset_operations.sas: creates the Employee and Company datasets from inline datalines and runs PROC PRINT + PROC CONTENTS on each. No edits needed; fully self-contained."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_format_custom_values",
+  "source_file": "formatting_1.sas",
+  "source_blob_sha": "99898becb9f4b52e9008a6ac195160c9c942b969",
+  "source_commit": "35c8d0e3fc79f16a277a3d573bbbeb621f2da625",
+  "notes": "Extract of formatting_1.sas: creates the payroll dataset from inline datalines, then defines and applies three custom PROC FORMAT value formats ($country character map, tier and class numeric range formats) plus a $2. truncation format. No edits needed."
+}
